@@ -1,0 +1,48 @@
+name: ukk_kantin
+description: "Aplikasi Kantin Sekolah UKK"
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icon bawaan
+  cupertino_icons: ^1.0.8
+
+  # Networking (Untuk request API ke server sekolah)
+  http: ^1.2.0
+
+  # Local Storage (Untuk simpan token login agar tidak login ulang terus)
+  shared_preferences: ^2.2.0
+
+  # State Management (Opsional, tapi kamu sudah menambahkannya jadi kita simpan)
+  provider: ^6.1.1
+
+  # Formatting (Untuk format Rupiah dan Tanggal)
+  intl: ^0.19.0
+  
+  # Fonts (PENTING: Agar font 'Montserrat' sesuai desain Figma terbaca)
+  google_fonts: ^6.1.0
+
+  # PDF & Printing (PENTING: Untuk fitur Cetak Nota/Resi)
+  pdf: ^3.10.0
+  printing: ^5.11.0
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Aset Gambar
+  # Pastikan kamu sudah membuat folder 'assets' dan di dalamnya folder 'images'
+  assets:
+    - assets/images/

@@ -1,0 +1,3391 @@
+﻿==============================
+.dart_tool\dartpad\web_plugin_registrant.dart
+------------------------------
+// Flutter web plugin registrant file.
+//
+// Generated file. Do not edit.
+//
+
+// @dart = 2.13
+// ignore_for_file: type=lint
+
+import 'package:image_picker_for_web/image_picker_for_web.dart';
+import 'package:printing/printing_web.dart';
+import 'package:shared_preferences_web/shared_preferences_web.dart';
+import 'package:flutter_web_plugins/flutter_web_plugins.dart';
+
+void registerPlugins([final Registrar? pluginRegistrar]) {
+  final Registrar registrar = pluginRegistrar ?? webPluginRegistrar;
+  ImagePickerPlugin.registerWith(registrar);
+  PrintingPlugin.registerWith(registrar);
+  SharedPreferencesPlugin.registerWith(registrar);
+  registrar.registerMessageHandler();
+}
+
+==============================
+.dart_tool\flutter_build\dart_plugin_registrant.dart
+------------------------------
+//
+// Generated file. Do not edit.
+// This file is generated from template in file `flutter_tools/lib/src/flutter_plugins.dart`.
+//
+
+// @dart = 3.10
+
+import 'dart:io'; // flutter_ignore: dart_io_import.
+import 'package:image_picker_android/image_picker_android.dart' as image_picker_android;
+import 'package:path_provider_android/path_provider_android.dart' as path_provider_android;
+import 'package:shared_preferences_android/shared_preferences_android.dart' as shared_preferences_android;
+import 'package:image_picker_ios/image_picker_ios.dart' as image_picker_ios;
+import 'package:path_provider_foundation/path_provider_foundation.dart' as path_provider_foundation;
+import 'package:shared_preferences_foundation/shared_preferences_foundation.dart' as shared_preferences_foundation;
+import 'package:file_selector_linux/file_selector_linux.dart' as file_selector_linux;
+import 'package:image_picker_linux/image_picker_linux.dart' as image_picker_linux;
+import 'package:path_provider_linux/path_provider_linux.dart' as path_provider_linux;
+import 'package:shared_preferences_linux/shared_preferences_linux.dart' as shared_preferences_linux;
+import 'package:file_selector_macos/file_selector_macos.dart' as file_selector_macos;
+import 'package:image_picker_macos/image_picker_macos.dart' as image_picker_macos;
+import 'package:path_provider_foundation/path_provider_foundation.dart' as path_provider_foundation;
+import 'package:shared_preferences_foundation/shared_preferences_foundation.dart' as shared_preferences_foundation;
+import 'package:file_selector_windows/file_selector_windows.dart' as file_selector_windows;
+import 'package:image_picker_windows/image_picker_windows.dart' as image_picker_windows;
+import 'package:path_provider_windows/path_provider_windows.dart' as path_provider_windows;
+import 'package:shared_preferences_windows/shared_preferences_windows.dart' as shared_preferences_windows;
+
+@pragma('vm:entry-point')
+class _PluginRegistrant {
+
+  @pragma('vm:entry-point')
+  static void register() {
+    if (Platform.isAndroid) {
+      try {
+        image_picker_android.ImagePickerAndroid.registerWith();
+      } catch (err) {
+        print(
+          '`image_picker_android` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        path_provider_android.PathProviderAndroid.registerWith();
+      } catch (err) {
+        print(
+          '`path_provider_android` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        shared_preferences_android.SharedPreferencesAndroid.registerWith();
+      } catch (err) {
+        print(
+          '`shared_preferences_android` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+    } else if (Platform.isIOS) {
+      try {
+        image_picker_ios.ImagePickerIOS.registerWith();
+      } catch (err) {
+        print(
+          '`image_picker_ios` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        path_provider_foundation.PathProviderFoundation.registerWith();
+      } catch (err) {
+        print(
+          '`path_provider_foundation` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        shared_preferences_foundation.SharedPreferencesFoundation.registerWith();
+      } catch (err) {
+        print(
+          '`shared_preferences_foundation` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+    } else if (Platform.isLinux) {
+      try {
+        file_selector_linux.FileSelectorLinux.registerWith();
+      } catch (err) {
+        print(
+          '`file_selector_linux` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        image_picker_linux.ImagePickerLinux.registerWith();
+      } catch (err) {
+        print(
+          '`image_picker_linux` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        path_provider_linux.PathProviderLinux.registerWith();
+      } catch (err) {
+        print(
+          '`path_provider_linux` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        shared_preferences_linux.SharedPreferencesLinux.registerWith();
+      } catch (err) {
+        print(
+          '`shared_preferences_linux` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+    } else if (Platform.isMacOS) {
+      try {
+        file_selector_macos.FileSelectorMacOS.registerWith();
+      } catch (err) {
+        print(
+          '`file_selector_macos` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        image_picker_macos.ImagePickerMacOS.registerWith();
+      } catch (err) {
+        print(
+          '`image_picker_macos` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        path_provider_foundation.PathProviderFoundation.registerWith();
+      } catch (err) {
+        print(
+          '`path_provider_foundation` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        shared_preferences_foundation.SharedPreferencesFoundation.registerWith();
+      } catch (err) {
+        print(
+          '`shared_preferences_foundation` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+    } else if (Platform.isWindows) {
+      try {
+        file_selector_windows.FileSelectorWindows.registerWith();
+      } catch (err) {
+        print(
+          '`file_selector_windows` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        image_picker_windows.ImagePickerWindows.registerWith();
+      } catch (err) {
+        print(
+          '`image_picker_windows` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        path_provider_windows.PathProviderWindows.registerWith();
+      } catch (err) {
+        print(
+          '`path_provider_windows` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+      try {
+        shared_preferences_windows.SharedPreferencesWindows.registerWith();
+      } catch (err) {
+        print(
+          '`shared_preferences_windows` threw an error: $err. '
+          'The app may not function as expected until you remove this plugin from pubspec.yaml'
+        );
+      }
+
+    }
+  }
+}
+
+==============================
+lib\main.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/ui/pages/edit_menu_page.dart';
+import 'package:ukk_kantin/ui/pages/splash_page.dart';
+import 'package:ukk_kantin/ui/pages/welcome_page.dart';
+import 'package:ukk_kantin/ui/pages/sign_in_page.dart';
+import 'package:ukk_kantin/ui/pages/sign_up_page.dart';
+// Jangan lupa import halaman Home yang baru
+import 'package:ukk_kantin/ui/pages/home_page.dart'; 
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Kantin Sekolah',
+      
+      // Mengatur tema warna global biar konsisten (Opsional tapi bagus)
+      theme: ThemeData(
+        scaffoldBackgroundColor: Colors.white,
+      ),
+  
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const SplashPage(),
+        '/welcome': (context) => const WelcomePage(),
+        '/sign-in': (context) => const SignInPage(),
+        '/sign-up': (context) => const SignUpPage(), // Bagian ini sudah benar
+       
+        
+        // --- BAGIAN INI KITA UPDATE ---
+        // Arahkan ke file HomePage() yang sebenarnya, bukan Scaffold teks biasa
+        '/home': (context) => const HomePage(), 
+        
+      },
+    );
+  }
+}
+
+==============================
+lib\models\product_model.dart
+------------------------------
+class ProductModel {
+  final int id;
+  final int idStan; 
+  final String name;
+  final int price;        // Harga Asli
+  final int? discountPrice; // Harga Diskon (Bisa null)
+  final String description;
+  final String? image;
+  
+  // Variable UI (Untuk Keranjang)
+  int quantity; 
+
+  ProductModel({
+    required this.id,
+    required this.idStan,
+    required this.name,
+    required this.price,
+    this.discountPrice,
+    required this.description,
+    this.image,
+    this.quantity = 0,
+  });
+
+  factory ProductModel.fromJson(Map<String, dynamic> json) {
+    // 1. LOGIKA HARGA ASLI
+    // Kita parse di sini biar rapi
+    int originalPrice = int.tryParse(json['harga']?.toString() ?? '0') ?? 0;
+    
+    // 2. LOGIKA HARGA DISKON
+    int? finalPrice;
+    // Cek key 'harga_diskon' (biasanya dari tabel diskon)
+    if (json['harga_diskon'] != null) {
+      finalPrice = int.tryParse(json['harga_diskon'].toString());
+    } 
+    // Cek key 'diskon' (kadang server kirim ini sebagai harga akhir)
+    else if (json['diskon'] != null) {
+      finalPrice = int.tryParse(json['diskon'].toString());
+    }
+
+    return ProductModel(
+      // --- PARSING ID (Coba semua kemungkinan) ---
+      id: int.tryParse(json['id_masakan']?.toString() ?? 
+             json['id_menu']?.toString() ?? 
+             json['id']?.toString() ?? 
+             '0') ?? 0,
+             
+      // --- PARSING ID STAN (Penting buat Checkout) ---
+      idStan: int.tryParse(json['id_stan']?.toString() ?? 
+                 json['id_user']?.toString() ?? 
+                 json['id_pemilik']?.toString() ?? 
+                 '0') ?? 0,
+
+      name: json['nama_makanan'] ?? json['name'] ?? 'Tanpa Nama',
+      
+      // --- HARGA ---
+      price: originalPrice,      // Pakai variabel yang sudah dihitung diatas
+      discountPrice: finalPrice, // Pakai variabel diskon
+      
+      description: json['deskripsi'] ?? json['type'] ?? 'Tersedia',
+      image: json['foto'],
+      
+      quantity: 0, // Default 0 saat data diambil
+    );
+  }
+}
+
+==============================
+lib\models\transaction_model.dart
+------------------------------
+class TransactionModel {
+  final int id;
+  final String date;
+  final String status;
+  final String invoice; 
+  final int total; 
+  final String customerName; 
+  final List<DetailTransaction> details; 
+
+  TransactionModel({
+    required this.id,
+    required this.date,
+    required this.status,
+    required this.invoice,
+    required this.total,
+    required this.customerName,
+    required this.details,
+  });
+factory TransactionModel.fromJson(Map<String, dynamic> json) {
+    // 1. Cek apakah ada detail transaksi. Jika null, beri list kosong []
+    var list = json['detail'] ?? json['details'] ?? json['detail_transaksi'];
+    List<DetailTransaction> detailList = [];
+    if (list is List) {
+      detailList = list.map((i) => DetailTransaction.fromJson(i)).toList();
+    }
+
+    // 2. Cek Total Harga (kadang string, kadang int, kadang null)
+    int parsedTotal = 0;
+    if (json['total_bayar'] != null) parsedTotal = int.tryParse(json['total_bayar'].toString()) ?? 0;
+    else if (json['total_harga'] != null) parsedTotal = int.tryParse(json['total_harga'].toString()) ?? 0;
+    else if (json['total'] != null) parsedTotal = int.tryParse(json['total'].toString()) ?? 0;
+
+    return TransactionModel(
+      // Pakai tryParse agar ID tidak error jika format string
+      id: int.tryParse(json['id']?.toString() ?? json['id_transaksi']?.toString() ?? '0') ?? 0,
+      
+      date: json['tanggal']?.toString() ?? json['created_at']?.toString() ?? '-',
+      status: json['status']?.toString() ?? 'pending',
+      invoice: json['invoice']?.toString() ?? '-',
+      total: parsedTotal,
+      customerName: json['nama_siswa']?.toString() ?? json['user']?['nama_siswa'] ?? 'User',
+      
+      details: detailList,
+    );
+  }
+}
+
+class DetailTransaction {
+  final String menuName;
+  final int qty;
+  final int price;
+
+  DetailTransaction({
+    required this.menuName,
+    required this.qty,
+    required this.price,
+  });
+
+  factory DetailTransaction.fromJson(Map<String, dynamic> json) {
+    return DetailTransaction(
+      menuName: json['nama_makanan'] ?? json['menu']?['nama_makanan'] ?? 'Menu',
+      qty: int.tryParse(json['qty']?.toString() ?? json['jumlah']?.toString() ?? '0') ?? 0,
+      price: int.tryParse(json['harga']?.toString() ?? json['subtotal']?.toString() ?? '0') ?? 0,
+    );
+  }
+}
+
+==============================
+lib\services\api_service.dart
+------------------------------
+import 'dart:convert';
+import 'package:http/http.dart' as http;
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:ukk_kantin/models/product_model.dart';
+import 'dart:io'; 
+import 'dart:convert';
+
+import 'package:ukk_kantin/models/transaction_model.dart'; // Wajib untuk jsonEncode
+
+
+class ApiService {
+  // Base URL Server Sekolah
+  static const String baseUrl = 'https://ukk-p2.smktelkom-mlg.sch.id/api';
+  
+  // --- PENTING: MAKER ID ---
+  // Ganti 'salma' dengan NISN atau nama kamu jika diminta spesifik oleh penguji.
+  // Server mewajibkan header ini ada.
+  static const String makerID = '1'; 
+
+ // ===============================================================
+  // 1. FUNGSI LOGIN (SUDAH DISESUAIKAN DENGAN RESPON 200 KAMU)
+  // ===============================================================
+  // Update fungsi Login untuk menangkap ID Stan/User
+  Future<Map<String, dynamic>> login(String username, String password, bool isStan) async {
+    final String endpoint = isStan ? '/login_stan' : '/login_siswa';
+    final url = Uri.parse('$baseUrl$endpoint');
+    
+    try {
+      final response = await http.post(
+        url,
+        headers: {'Content-Type': 'application/json', 'makerID': makerID},
+        body: jsonEncode({'username': username, 'password': password}),
+      );
+
+      print("LOGIN RESPONSE: ${response.body}"); // KITA INTIP ISI LOGINNYA
+
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        String? token = data['access_token'] ?? data['token']; 
+        
+        if (token != null) {
+          // CARI DATA USER
+          Map<String, dynamic> userData = {};
+          if (data['user'] != null) {
+            userData = data['user'];
+          } else if (data['data'] != null) {
+            userData = data['data']; // Kadang server taruh di 'data'
+          }
+
+          // CARI ID (LOGIKA DETEKTIF)
+          int id = 0;
+          // Cek 1: id_stan (biasanya untuk stan)
+          if (userData.containsKey('id_stan')) {
+            id = int.tryParse(userData['id_stan'].toString()) ?? 0;
+          } 
+          // Cek 2: id_siswa (biasanya untuk siswa)
+          else if (userData.containsKey('id_siswa')) {
+             id = int.tryParse(userData['id_siswa'].toString()) ?? 0;
+          }
+          // Cek 3: id (universal)
+          else if (userData.containsKey('id')) {
+             id = int.tryParse(userData['id'].toString()) ?? 0;
+          }
+
+          print("ID BERHASIL DITEMUKAN: $id"); // Pastikan ini BUKAN 0
+
+          // Simpan Token & ID
+          await _saveToken(
+            token, 
+            userData['role'] ?? (isStan ? 'stan' : 'siswa'), 
+            userData['username'] ?? username,
+            id 
+          );
+          return {'success': true, 'data': data};
+        }
+      }
+      return {'success': false, 'message': 'Login Gagal'};
+    } catch (e) {
+      return {'success': false, 'message': 'Error: $e'};
+    }
+  }
+
+  // Update fungsi _saveToken untuk simpan ID
+ Future<void> _saveToken(String token, String role, String name, int id) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('token', token);
+    await prefs.setString('role', role);
+    await prefs.setString('username', name);
+    await prefs.setInt('my_id', id); // PENTING: Simpan ID
+  }
+  
+  // Fungsi baru untuk ambil ID
+  Future<int> getMyId() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getInt('my_id') ?? 0;
+  }
+
+  // ===============================================================
+  // 2. FUNGSI REGISTER (Daftar Baru)
+  // ===============================================================
+// Ganti fungsi register lama dengan ini di api_service.dart
+Future<bool> register({
+  required String nama,
+  required String alamat,
+  required String telp,
+  required String username,
+  required String password,
+  File? foto,
+  required bool isStan,
+}) async {
+  // Jika Stan, endpoint mungkin beda, tapi di sini kita fokus ke reg_siswa sesuai data baru
+  final String endpoint = isStan ? '/register_stan' : '/register_siswa';
+  final url = Uri.parse('$baseUrl$endpoint');
+
+  try {
+    var request = http.MultipartRequest('POST', url);
+    request.headers['makerID'] = makerID;
+
+    // Field untuk Siswa sesuai data terbaru kamu
+    request.fields['nama_siswa'] = nama;
+    request.fields['alamat'] = alamat;
+    request.fields['telp'] = telp;
+    request.fields['username'] = username;
+    request.fields['password'] = password;
+
+    if (foto != null) {
+      request.files.add(await http.MultipartFile.fromPath('foto', foto.path));
+    }
+
+    var response = await request.send();
+    return response.statusCode == 200;
+  } catch (e) {
+    print("Error Register: $e");
+    return false;
+  }
+}
+
+  // ===============================================================
+  // 3. AMBIL DATA MAKANAN (SISWA)
+  // ===============================================================
+ Future<List<ProductModel>> getFoods({String query = ''}) async {
+    // KEMBALI KE /getmenufood TAPI PAKAI METODE GET DI BAWAH
+    return _fetchMenu('/getmenufood', query: query);
+  }
+ Future<List<ProductModel>> getDrinks({String query = ''}) async {
+    return _fetchMenu('/getmenudrink', query: query);
+  }
+
+  // Fungsi Helper biar tidak nulis ulang
+  Future<List<ProductModel>> _fetchMenu(String endpoint, {String query = ''}) async {
+    final token = await getToken();
+    final url = Uri.parse('$baseUrl$endpoint');
+
+    try {
+      var request = http.MultipartRequest('POST', url);
+      
+      request.headers['Authorization'] = 'Bearer $token';
+      request.headers['makerID'] = makerID;
+      
+      // DISINI KUNCINYA: Kirim text yang diketik user ke server
+      request.fields['search'] = query; 
+
+      var response = await request.send();
+      var responseData = await http.Response.fromStream(response);
+
+      if (response.statusCode == 200) {
+        final data = jsonDecode(responseData.body);
+        
+        List<dynamic> listData = [];
+        if (data is Map && data.containsKey('data')) {
+           listData = data['data'];
+        } else if (data is List) {
+           listData = data;
+        }
+
+        return listData.map((item) => ProductModel.fromJson(item)).toList();
+      } else {
+        return [];
+      }
+    } catch (e) {
+      return [];
+    }
+  }
+
+  Future<String?> getToken() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getString('token');
+  }
+
+  Future<String?> getRole() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getString('role');
+  }
+  
+  Future<void> logout() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.clear();
+  }
+  // ===============================================================
+  // 4. FITUR STAN: CRUD MENU
+  // ===============================================================
+  
+  // A. Ambil Menu Khusus Stan Tersebut
+  Future<List<ProductModel>> getStanMenu() async {
+    final token = await getToken();
+    // Sesuai API Stan: 2.1.(POST)showmenu
+    final url = Uri.parse('$baseUrl/showmenu'); 
+
+    try {
+      final response = await http.post( // Perhatikan: Ini POST sesuai list kamu
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'Accept': 'application/json',
+          'makerID': makerID, 
+        },
+      );
+
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        List<dynamic> listData = data['data'] ?? [];
+        return listData.map((item) => ProductModel.fromJson(item)).toList();
+      } else {
+        return [];
+      }
+    } catch (e) {
+      print("Error Get Stan Menu: $e");
+      return [];
+    }
+  }
+
+// B. Tambah Menu dengan FOTO (Multipart Request)
+// B. Tambah Menu Baru (FIXED VERSION)
+  Future<bool> addMenu(String name, String price, String type, String description, File? imageFile) async {
+    // 1. URL YANG BENAR (Tanpa garis bawah, sesuai kode yang berhasil tadi)
+    final url = Uri.parse('$baseUrl/tambahmenu'); 
+
+    // 2. Ambil Token (Wajib untuk admin)
+    final token = await getToken();
+
+    try {
+      var request = http.MultipartRequest('POST', url);
+      
+      // 3. Header LENGKAP (Token + MakerID)
+      request.headers['Authorization'] = 'Bearer $token';
+      request.headers['makerID'] = makerID;
+
+      // 4. Data Teks (Sudah termasuk deskripsi)
+      request.fields['nama_makanan'] = name;
+      request.fields['harga'] = price;
+      request.fields['jenis'] = type;
+      request.fields['deskripsi'] = description; // <-- Field baru
+
+      // 5. Data Gambar
+      if (imageFile != null) {
+        var pic = await http.MultipartFile.fromPath('foto', imageFile.path);
+        request.files.add(pic);
+      }
+
+      print("Sedang mengirim ke: $url");
+      
+      var response = await request.send();
+      var responseData = await http.Response.fromStream(response);
+
+      print("Status Tambah Menu: ${response.statusCode}");
+      print("Respon Server: ${responseData.body}");
+
+      return response.statusCode == 200 || response.statusCode == 201;
+    } catch (e) {
+      print("Error Tambah Menu: $e");
+      return false;
+    }
+  }
+// D. Update Menu (Versi Aman dengan Token)
+  Future<bool> updateMenu(int id, String name, String price, String type, String desc, File? imageFile) async {
+    final token = await getToken(); // 1. Ambil Token
+    final url = Uri.parse('$baseUrl/updatemenu/$id'); 
+
+    try {
+      var request = http.MultipartRequest('POST', url);
+      
+      // 2. Pasang Header Token
+      request.headers['Authorization'] = 'Bearer $token'; 
+      request.headers['makerID'] = makerID;
+
+      request.fields['nama_makanan'] = name;
+      request.fields['harga'] = price;
+      request.fields['jenis'] = type;
+      request.fields['deskripsi'] = desc;
+
+      if (imageFile != null) {
+        var pic = await http.MultipartFile.fromPath('foto', imageFile.path);
+        request.files.add(pic);
+      }
+
+      var response = await request.send();
+      return response.statusCode == 200;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  // C. Hapus Menu
+  Future<bool> deleteMenu(int id) async {
+    final token = await getToken();
+    final url = Uri.parse('$baseUrl/hapus_menu/$id'); // Parameter ID di URL
+
+    try {
+      final response = await http.delete(
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'makerID': makerID, 
+        },
+      );
+      
+      return response.statusCode == 200;
+    } catch (e) {
+      return false;
+    }
+  }
+  // ==========================================
+  // FITUR SISWA (PESAN & CARI)
+  // ==========================================
+
+  // E. PESAN MAKANAN (Checkout)
+  // Sesuai CURL: Method GET dengan Body JSON
+  Future<bool> pesanMakanan(int idStan, List<Map<String, dynamic>> listPesanan) async {
+    final url = Uri.parse('$baseUrl/pesan');
+    final token = await getToken();
+
+    try {
+      // KARENA SERVER MINTA "GET" TAPI BAWA DATA JSON:
+      // Kita tidak bisa pakai http.get(), harus pakai http.Request manual.
+      final request = http.Request('GET', url);
+      
+      // Header
+      request.headers['Authorization'] = 'Bearer $token';
+      request.headers['makerID'] = makerID;
+      request.headers['Content-Type'] = 'application/json'; // Wajib karena kirim JSON
+
+      // Susun Body sesuai format CURL kamu:
+      // { "id_stan": 1, "pesan": [ {"id_menu": 3, "qty": 1} ] }
+      final bodyData = jsonEncode({
+        "id_stan": idStan,
+        "pesan": listPesanan, 
+      });
+
+      request.body = bodyData;
+
+      print("Mengirim Order (GET w/ Body): $bodyData");
+
+      // Kirim Request
+      final streamedResponse = await request.send();
+      final response = await http.Response.fromStream(streamedResponse);
+
+      print("Status Pesan: ${response.statusCode}");
+      print("Respon Pesan: ${response.body}");
+
+      // Sukses jika 200
+      return response.statusCode == 200;
+    } catch (e) {
+      print("Error Pesan: $e");
+      return false;
+    }
+  }
+
+  // F. CARI MAKANAN (Search)
+  // Sesuai CURL: Method POST dengan Form Data
+  Future<List<ProductModel>> searchMenu(String keyword) async {
+    final url = Uri.parse('$baseUrl/getmenufood');
+    final token = await getToken();
+
+    try {
+      // Ini pakai POST biasa karena form-data
+      var request = http.MultipartRequest('POST', url);
+      
+      request.headers['Authorization'] = 'Bearer $token';
+      request.headers['makerID'] = makerID;
+
+      // Field search sesuai CURL
+      request.fields['search'] = keyword; 
+
+      var response = await request.send();
+      var responseData = await http.Response.fromStream(response);
+
+      if (response.statusCode == 200) {
+        // Parsing data hasil pencarian
+        // Asumsi format JSON: { "data": [...] } atau langsung [...]
+        // Sesuaikan dengan respon aslimu nanti.
+        final List data = jsonDecode(responseData.body)['data'] ?? []; 
+        return data.map((json) => ProductModel.fromJson(json)).toList();
+      } else {
+        return [];
+      }
+    } catch (e) {
+      print("Error Search: $e");
+      return [];
+    }
+  }
+  Future<List<TransactionModel>> getTransactions({required bool isStan}) async {
+    final token = await getToken();
+    
+    String urlString;
+    
+    if (isStan) {
+      // PERUBAHAN 1: Stan pakai endpoint getorder berdasarkan status 'menunggu'
+      // Dokumentasi 
+      urlString = '$baseUrl/getorder/menunggu'; 
+    } else {
+      // PERUBAHAN 2: Siswa pakai endpoint showorderbymonth
+      // Dokumentasi 
+      DateTime now = DateTime.now();
+      String monthStr = "${now.year}-${now.month.toString().padLeft(2, '0')}";
+      urlString = '$baseUrl/showorderbymonthbysiswa/$monthStr';
+    }
+
+    final url = Uri.parse(urlString);
+
+    try {
+      final response = await http.get(
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'Accept': 'application/json',
+          'makerID': makerID,
+        },
+      );
+
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        List<dynamic> listData = [];
+
+        // Logic untuk handle format data yang berbeda-beda
+        if (data is Map && data.containsKey('data')) {
+           listData = data['data'];
+        } else if (data is List) {
+           listData = data;
+        }
+
+        return listData.map((item) => TransactionModel.fromJson(item)).toList();
+      }
+      return [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+
+  // Update Status Pesanan (Hanya Stan)
+  // Status: dimasak, diantar, selesai
+ Future<bool> updateStatusTransaksi(int id, String status) async {
+    final token = await getToken();
+    final url = Uri.parse('$baseUrl/updatestatus/$id'); // Dokumentasi 
+
+    try {
+      // PERUBAHAN PENTING: Ganti http.post menjadi http.put
+      final response = await http.put( 
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'Content-Type': 'application/json',
+          'makerID': makerID,
+        },
+        body: jsonEncode({'status': status}),
+      );
+
+      return response.statusCode == 200;
+    } catch (e) {
+      return false;
+    }
+  }
+  // ... kode lainnya ...
+
+  // FITUR 5: DISKON SESUAI MOMEN
+  // Dokumentasi 
+  Future<List<ProductModel>> getDiscountMenus() async {
+    final token = await getToken();
+    final url = Uri.parse('$baseUrl/getmenudiskonsiswa'); // Endpoint khusus diskon
+
+    try {
+      // Endpoint ini methodnya POST walau ambil data (sesuai dokumentasi PDF)
+      final response = await http.post(
+        url,
+        headers: {
+          'Authorization': 'Bearer $token', 
+          'makerID': makerID
+        },
+      );
+
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        List<dynamic> listData = [];
+        
+        if (data is Map && data.containsKey('data')) {
+           listData = data['data'];
+        } else if (data is List) {
+           listData = data;
+        }
+        
+        return listData.map((item) => ProductModel.fromJson(item)).toList();
+      }
+      return [];
+    } catch (e) {
+      print("Error Get Diskon: $e");
+      return [];
+    }
+  }
+  // A. Lihat Daftar Diskon Saya (VERSI DEBUG)
+ // A. Lihat Daftar Diskon (REVISI: KIRIM ID STAN)
+  // A. Lihat Daftar Diskon (VERSI MINIMALIS)
+ Future<List<dynamic>> getDiscounts() async {
+    final token = await getToken();
+    final myId = await getMyId(); // 627
+    final url = Uri.parse('$baseUrl/showdiskon');
+
+    try {
+      print("--- TRIK: AMBIL SEMUA DATA (TANPA FILTER) ---");
+      
+      // KITA KIRIM BODY KOSONG "{}"
+      // Harapannya: Server bingung dan kasih semua data promo yang ada di database
+      final response = await http.post(
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'Content-Type': 'application/json',
+        },
+        body: jsonEncode({}), // JANGAN KIRIM ID_STAN DISINI
+      );
+
+      print("Respon Raw: ${response.body}");
+
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        List<dynamic> allDiscounts = [];
+
+        // 1. Ambil List Data Mentah
+        if (data is Map) {
+           if (data['data'] != null) allDiscounts = data['data'];
+           else if (data['diskon'] != null) allDiscounts = data['diskon'];
+        } else if (data is List) {
+           allDiscounts = data;
+        }
+
+        print("Total Semua Promo (Punya Orang Lain Juga): ${allDiscounts.length}");
+
+        // 2. FILTER MANUAL DI FLUTTER (Client-Side Filtering)
+        // Kita cari manual yang id_stan-nya 627
+        final myDiscounts = allDiscounts.where((item) {
+           // Pastikan konversi ke String biar aman
+           final itemStanId = item['id_stan'].toString();
+           final myStanId = myId.toString();
+           
+           // Debugging: Cek satu-satu
+           // print("Cek Item: ID Stan $itemStanId vs Punya Saya $myStanId");
+           
+           return itemStanId == myStanId;
+        }).toList();
+
+        print("Hasil Filter (Punya Saya): ${myDiscounts.length}");
+        return myDiscounts;
+      }
+      return [];
+    } catch (e) {
+      print("Error Trik: $e");
+      return [];
+    }
+  }
+  // B. Buat Event Diskon Baru (Wadah)
+// B. Buat Event Diskon Baru (Wadah)
+  // Tambahkan parameter int percentage
+ // B. Buat Event Diskon Baru (REVISI FINAL: KIRIM ID STAN)
+  Future<bool> createDiscount(String name, String desc, String start, String end, int percentage) async {
+    final token = await getToken();
+    final myId = await getMyId(); // Ambil ID Stan kita (627)
+    final url = Uri.parse('$baseUrl/tambahdiskon');
+
+    try {
+      print("--- MEMBUAT DISKON (DENGAN ID STAN: $myId) ---");
+      
+      final bodyMap = {
+          'id_stan': myId,   
+          'id_user': myId,       // <--- INI KUNCINYA! JANGAN SAMPAI LEWAT
+          'nama_diskon': name,
+          'keterangan': desc,
+          'status': 'aktif',
+          'persentase_diskon': percentage,
+          'tanggal_awal': start,
+          'tanggal_akhir': end,
+      };
+      
+      print("Body Kirim: $bodyMap");
+
+      final response = await http.post(
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'Content-Type': 'application/json',
+          'makerID': makerID
+        },
+        body: jsonEncode(bodyMap),
+      );
+
+      print("Status Create: ${response.statusCode}");
+      print("Respon Server: ${response.body}"); 
+
+      final data = jsonDecode(response.body);
+      return response.statusCode == 200 && (data['status'] == true || data['status'] == 'true');
+    } catch (e) {
+      print("Error Create Diskon: $e");
+      return false;
+    }
+  }
+
+  // C. Masukkan Menu ke Diskon
+ Future<bool> addMenuToDiscount(int idDiskon, int idMasakan, int hargaDiskon) async {
+    final token = await getToken();
+    final url = Uri.parse('$baseUrl/insert_menu_diskon');
+
+    try {
+      print("--- MENAMBAH MENU KE DISKON ---");
+      print("ID Diskon: $idDiskon, ID Masakan: $idMasakan, Harga: $hargaDiskon");
+
+      final response = await http.post(
+        url,
+        headers: {
+          'Authorization': 'Bearer $token',
+          'Content-Type': 'application/json',
+          'makerID': makerID
+        },
+        body: jsonEncode({
+          'id_diskon': idDiskon,
+          'id_masakan': idMasakan,
+          'harga_diskon': hargaDiskon
+        }),
+      );
+
+      print("Status Insert Menu Diskon: ${response.statusCode}");
+      print("Respon Server: ${response.body}"); // LIHAT INI NANTI
+
+      return response.statusCode == 200;
+    } catch (e) {
+      print("Error Insert Menu Diskon: $e");
+      return false;
+    }
+  }
+  
+  // ... kode lainnya ...
+}
+
+==============================
+lib\shared\theme.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+
+// --- WARNA (Sesuai Hex Code Figma) ---
+// Merah Background Utama (Hampir semua halaman pakai ini)
+Color kPrimaryColor = const Color(0xFFFF0101); 
+
+// Putih & Hitam Dasar
+Color kWhiteColor = const Color(0xFFFFFFFF);
+Color kBlackColor = const Color(0xFF000000);
+
+// Abu-abu (Untuk tombol non-aktif atau background input)
+Color kGreyColor = const Color(0xFFA7A9A8); 
+Color kLightGreyColor = const Color(0xFFE8E8E8); // Background Home/Login
+Color kDarkGreyColor = const Color(0xFFD9D9D9); // Background Halaman Pelanggan
+
+// Warna Aksen (Tombol Edit & Voucher)
+Color kCyanColor = const Color(0xFF38E4FF); 
+Color kBlueColor = const Color(0xFF00BFFF); 
+
+// --- TEXT STYLES (Font: Montserrat) ---
+TextStyle blackTextStyle = GoogleFonts.montserrat(
+  color: kBlackColor,
+);
+
+TextStyle whiteTextStyle = GoogleFonts.montserrat(
+  color: kWhiteColor,
+);
+
+TextStyle greyTextStyle = GoogleFonts.montserrat(
+  color: kGreyColor,
+);
+
+TextStyle primaryTextStyle = GoogleFonts.montserrat(
+  color: kPrimaryColor,
+);
+
+// --- FONT WEIGHTS (Ketebalan Huruf) ---
+FontWeight light = FontWeight.w300;
+FontWeight regular = FontWeight.w400;
+FontWeight medium = FontWeight.w500;
+FontWeight semiBold = FontWeight.w600;
+FontWeight bold = FontWeight.w700;
+FontWeight extraBold = FontWeight.w800; // Sering dipakai di Judul Figma Anda
+
+==============================
+lib\ui\pages\add_menu_page.dart
+------------------------------
+import 'dart:io'; 
+import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:ukk_kantin/services/api_service.dart'; 
+
+class AddMenuPage extends StatefulWidget {
+  const AddMenuPage({super.key});
+
+  @override
+  State<AddMenuPage> createState() => _AddMenuPageState();
+}
+
+class _AddMenuPageState extends State<AddMenuPage> {
+  // 1. Controller Input
+  final TextEditingController nameController = TextEditingController();
+  final TextEditingController priceController = TextEditingController();
+  
+  // INI PENTING: Controller untuk Deskripsi
+  final TextEditingController descController = TextEditingController(); 
+
+  // 2. Variabel Lain
+  String selectedType = 'makanan'; 
+  File? selectedImage; 
+  bool isLoading = false; 
+
+  // Fungsi Ambil Gambar
+  Future<void> pickImage() async {
+    final ImagePicker picker = ImagePicker();
+    final XFile? returnedImage = await picker.pickImage(source: ImageSource.gallery);
+    if (returnedImage == null) return;
+    setState(() {
+      selectedImage = File(returnedImage.path);
+    });
+  }
+
+  // Fungsi Simpan (Tombol ditekan)
+  void handleSave() async {
+    // Validasi Dasar
+    if (nameController.text.isEmpty || priceController.text.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text("Nama dan Harga wajib diisi!")),
+      );
+      return;
+    }
+
+    // Validasi Gambar (Opsional, tapi sebaiknya ada)
+    if (selectedImage == null) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text("Wajib pilih gambar menu!")),
+      );
+      return;
+    }
+
+    setState(() { isLoading = true; });
+
+    // Panggil API
+    bool success = await ApiService().addMenu(
+      nameController.text,
+      priceController.text,
+      selectedType,          
+      descController.text,   // <-- Kirim Deskripsi di sini
+      selectedImage,         
+    );
+
+    setState(() { isLoading = false; });
+
+    if (success) {
+      if (!mounted) return;
+      Navigator.pop(context, true); // Balik dan refresh
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(backgroundColor: Colors.green, content: Text("Menu Berhasil Ditambah!")),
+      );
+    } else {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(backgroundColor: Colors.red, content: Text("Gagal. Cek koneksi/server.")),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text("Tambah Menu Baru")),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // A. GAMBAR
+            GestureDetector(
+              onTap: pickImage,
+              child: Container(
+                width: double.infinity,
+                height: 150,
+                decoration: BoxDecoration(
+                  color: Colors.grey[300],
+                  borderRadius: BorderRadius.circular(12),
+                  image: selectedImage != null 
+                    ? DecorationImage(image: FileImage(selectedImage!), fit: BoxFit.cover)
+                    : null,
+                ),
+                child: selectedImage == null 
+                  ? const Icon(Icons.camera_alt, size: 50, color: Colors.grey)
+                  : null,
+              ),
+            ),
+            const SizedBox(height: 20),
+
+            // B. NAMA MAKANAN
+            const Text("Nama Menu", style: TextStyle(fontWeight: FontWeight.bold)),
+            TextFormField(
+              controller: nameController,
+              decoration: InputDecoration(
+                hintText: "Contoh: Nasi Goreng",
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+              ),
+            ),
+            const SizedBox(height: 16),
+
+            // C. HARGA
+            const Text("Harga", style: TextStyle(fontWeight: FontWeight.bold)),
+            TextFormField(
+              controller: priceController,
+              keyboardType: TextInputType.number,
+              decoration: InputDecoration(
+                hintText: "Contoh: 15000",
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+              ),
+            ),
+            const SizedBox(height: 16),
+
+            // D. JENIS (Dropdown)
+            const Text("Jenis", style: TextStyle(fontWeight: FontWeight.bold)),
+            DropdownButtonFormField<String>(
+              value: selectedType,
+              items: const [
+                DropdownMenuItem(value: 'makanan', child: Text("Makanan")),
+                DropdownMenuItem(value: 'minuman', child: Text("Minuman")),
+              ],
+              onChanged: (value) {
+                setState(() { selectedType = value!; });
+              },
+              decoration: InputDecoration(
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+              ),
+            ),
+            const SizedBox(height: 16),
+
+            // --- INI BAGIAN YANG TADI HILANG ---
+            // E. DESKRIPSI
+            const Text("Deskripsi", style: TextStyle(fontWeight: FontWeight.bold)),
+            const SizedBox(height: 8),
+            TextFormField(
+              controller: descController,
+              maxLines: 3, 
+              decoration: InputDecoration(
+                hintText: "Jelaskan detail menu...",
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+              ),
+            ),
+            // ------------------------------------
+
+            const SizedBox(height: 40),
+
+            // F. TOMBOL SIMPAN
+            SizedBox(
+              height: 50,
+              width: double.infinity,
+              child: ElevatedButton(
+                onPressed: isLoading ? null : handleSave,
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.red, // Sesuaikan warna
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                ),
+                child: isLoading 
+                  ? const CircularProgressIndicator(color: Colors.white)
+                  : const Text("Simpan Menu", style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold)),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\checkout_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/models/product_model.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+
+class CheckoutPage extends StatefulWidget {
+  final List<ProductModel> cartItems;
+
+  const CheckoutPage({super.key, required this.cartItems});
+
+  @override
+  State<CheckoutPage> createState() => _CheckoutPageState();
+}
+
+class _CheckoutPageState extends State<CheckoutPage> {
+  bool isLoading = false;
+
+  @override
+  Widget build(BuildContext context) {
+    // Kelompokkan Item berdasarkan Stan (Satu Transaksi per Stan biasanya lebih aman)
+    // Tapi untuk simplifikasi UKK, kita anggap order langsung dikirim.
+    
+    // Hitung total
+    int totalPrice = widget.cartItems.fold(0, (sum, item) => sum + (item.price * item.quantity));
+
+    void handleCheckout() async {
+      setState(() { isLoading = true; });
+
+      // Kita perlu mengirim request PER STAN karena API pesanMakanan butuh id_stan tunggal
+      // Jadi kita kelompokkan item berdasarkan idStan
+      Map<int, List<Map<String, dynamic>>> ordersByStan = {};
+
+      for (var item in widget.cartItems) {
+        if (!ordersByStan.containsKey(item.idStan)) {
+          ordersByStan[item.idStan] = [];
+        }
+        ordersByStan[item.idStan]!.add({
+          "id_menu": item.id,
+          "qty": item.quantity,
+          "harga": item.price // Kadang server butuh ini, kadang tidak
+        });
+      }
+      // ...
+      for (var item in widget.cartItems) {
+        if (!ordersByStan.containsKey(item.idStan)) {
+          ordersByStan[item.idStan] = [];
+        }
+        
+        // DEBUGGING: Cek apakah ID sudah benar sebelum kirim
+        print("Menambahkan item ke keranjang: ID=${item.id}, Nama=${item.name}");
+
+        ordersByStan[item.idStan]!.add({
+          "id_menu": item.id, // Pastikan ini item.id (bukan hardcode 0)
+          "qty": item.quantity,
+          "harga": item.price 
+        });
+      }
+      // ...
+
+      bool allSuccess = true;
+
+      // Kirim API loop per Stan
+      for (var stanId in ordersByStan.keys) {
+        bool success = await ApiService().pesanMakanan(
+          stanId, 
+          ordersByStan[stanId]!
+        );
+        if (!success) allSuccess = false;
+      }
+
+      setState(() { isLoading = false; });
+
+      if (allSuccess) {
+        showDialog(
+          context: context,
+          barrierDismissible: false,
+          builder: (context) => AlertDialog(
+            title: const Text('Berhasil!'),
+            content: const Text('Pesanan berhasil dibuat.'),
+            actions: [
+              TextButton(
+                onPressed: () {
+                  // Reset Cart (Manual di Home) dan Balik ke Home
+                  Navigator.pop(context); // Tutup dialog
+                  Navigator.pop(context); // Balik ke Home
+                },
+                child: const Text('OK'),
+              )
+            ],
+          ),
+        );
+      } else {
+        ScaffoldMessenger.of(context).showSnackBar(
+           SnackBar(backgroundColor: kPrimaryColor, content: const Text('Gagal membuat pesanan sebagian/seluruhnya.')),
+        );
+      }
+    }
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Konfirmasi Pesanan', style: blackTextStyle.copyWith(fontWeight: bold)),
+        backgroundColor: kWhiteColor,
+        elevation: 0,
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back, color: Colors.black),
+          onPressed: () => Navigator.pop(context),
+        ),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(24),
+        children: [
+          // List Item
+          ...widget.cartItems.map((item) => Container(
+            margin: const EdgeInsets.only(bottom: 12),
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: kWhiteColor,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: kLightGreyColor),
+            ),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(item.name, style: blackTextStyle.copyWith(fontWeight: semiBold)),
+                    Text('Rp ${item.price} x ${item.quantity}', style: greyTextStyle),
+                  ],
+                ),
+                Text('Rp ${item.price * item.quantity}', style: blackTextStyle.copyWith(fontWeight: bold)),
+              ],
+            ),
+          )),
+          
+          const Divider(thickness: 1, height: 40),
+
+          // Total
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text('Total Bayar', style: blackTextStyle.copyWith(fontSize: 16)),
+              Text('Rp $totalPrice', style: primaryTextStyle.copyWith(fontSize: 20, fontWeight: bold)),
+            ],
+          ),
+
+          const SizedBox(height: 30),
+
+          // Button
+          isLoading 
+            ? const Center(child: CircularProgressIndicator())
+            : SizedBox(
+                width: double.infinity,
+                height: 50,
+                child: ElevatedButton(
+                  onPressed: handleCheckout,
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: kPrimaryColor,
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  ),
+                  child: Text('Pesan Sekarang', style: whiteTextStyle.copyWith(fontSize: 16, fontWeight: bold)),
+                ),
+              ),
+        ],
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\edit_menu_page.dart
+------------------------------
+import 'dart:io';
+import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:ukk_kantin/models/product_model.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+
+
+class EditMenuPage extends StatefulWidget {
+  final ProductModel product; // Terima data menu yang mau diedit
+  const EditMenuPage({super.key, required this.product});
+
+  @override
+  State<EditMenuPage> createState() => _EditMenuPageState();
+}
+
+class _EditMenuPageState extends State<EditMenuPage> {
+  late TextEditingController nameController;
+  late TextEditingController priceController;
+  late TextEditingController descController;
+  String selectedType = 'makanan';
+  File? selectedImage;
+  bool isLoading = false;
+
+  @override
+  void initState() {
+    super.initState();
+    // Isi form dengan data lama
+    nameController = TextEditingController(text: widget.product.name);
+    priceController = TextEditingController(text: widget.product.price.toString());
+    descController = TextEditingController(text: widget.product.description);
+    // Cek jenis untuk dropdown (kalau API tidak kirim jenis, default makanan)
+    // Disini kita asumsi default dulu, atau kamu bisa sesuaikan logika jika ada data jenis di model
+  }
+
+  Future<void> pickImage() async {
+    final ImagePicker picker = ImagePicker();
+    final XFile? returnedImage = await picker.pickImage(source: ImageSource.gallery);
+    if (returnedImage == null) return;
+    setState(() {
+      selectedImage = File(returnedImage.path);
+    });
+  }
+
+  void handleUpdate() async {
+    setState(() { isLoading = true; });
+
+    bool success = await ApiService().updateMenu(
+      widget.product.id,
+      nameController.text,
+      priceController.text,
+      selectedType,
+      descController.text,
+      selectedImage, // Bisa null kalau tidak ganti foto
+    );
+
+    setState(() { isLoading = false; });
+
+    if (success) {
+      if (mounted) Navigator.pop(context, true); // Kembali & refresh
+    } else {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Gagal update menu!')),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text("Edit Menu")),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // Gambar
+            GestureDetector(
+              onTap: pickImage,
+              child: Container(
+                width: double.infinity,
+                height: 150,
+                decoration: BoxDecoration(
+                  color: Colors.grey[200],
+                  borderRadius: BorderRadius.circular(12),
+                  image: selectedImage != null
+                      ? DecorationImage(image: FileImage(selectedImage!), fit: BoxFit.cover)
+                      : DecorationImage(
+                          // Tampilkan gambar lama dari URL jika belum pilih gambar baru
+                          image: NetworkImage('https://ukk-p2.smktelkom-mlg.sch.id/${widget.product.image}'),
+                          fit: BoxFit.cover,
+                          onError: (_,__) {}, // Fallback handled by color
+                        ),
+                ),
+                child: selectedImage == null
+                    ? const Center(child: Icon(Icons.camera_alt, color: Colors.grey))
+                    : null,
+              ),
+            ),
+            const SizedBox(height: 10),
+            const Center(child: Text("Ketuk gambar untuk mengganti foto", style: TextStyle(color: Colors.grey))),
+            
+            const SizedBox(height: 20),
+            TextFormField(
+              controller: nameController,
+              decoration: const InputDecoration(labelText: 'Nama Menu', border: OutlineInputBorder()),
+            ),
+            const SizedBox(height: 16),
+            TextFormField(
+              controller: priceController,
+              keyboardType: TextInputType.number,
+              decoration: const InputDecoration(labelText: 'Harga', border: OutlineInputBorder()),
+            ),
+            const SizedBox(height: 16),
+            DropdownButtonFormField(
+              value: selectedType,
+              items: const [
+                DropdownMenuItem(value: 'makanan', child: Text("Makanan")),
+                DropdownMenuItem(value: 'minuman', child: Text("Minuman")),
+              ],
+              onChanged: (val) => setState(() => selectedType = val!),
+              decoration: const InputDecoration(border: OutlineInputBorder()),
+            ),
+            const SizedBox(height: 16),
+            TextFormField(
+              controller: descController,
+              maxLines: 3,
+              decoration: const InputDecoration(labelText: 'Deskripsi', border: OutlineInputBorder()),
+            ),
+            const SizedBox(height: 30),
+            SizedBox(
+              width: double.infinity,
+              height: 50,
+              child: ElevatedButton(
+                onPressed: isLoading ? null : handleUpdate,
+                style: ElevatedButton.styleFrom(backgroundColor: kPrimaryColor),
+                child: isLoading 
+                  ? const CircularProgressIndicator(color: Colors.white)
+                  : const Text("Update Menu", style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\home_page.dart
+------------------------------
+import 'dart:async'; // Tambahkan ini untuk Debouncer (biar gak spam server)
+import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:ukk_kantin/models/product_model.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+import 'package:ukk_kantin/ui/pages/add_menu_page.dart';
+import 'package:ukk_kantin/ui/pages/edit_menu_page.dart';
+import 'package:ukk_kantin/ui/pages/checkout_page.dart';
+import 'package:ukk_kantin/ui/pages/manage_discount_page.dart';
+import 'package:ukk_kantin/ui/pages/transaction_page.dart';
+
+class HomePage extends StatefulWidget {
+  
+  const HomePage({super.key});
+
+  @override
+  State<HomePage> createState() => _HomePageState();
+}
+
+class _HomePageState extends State<HomePage> {
+  // Tambahkan fungsi ini di dalam class _HomePageState
+void fetchPromoProducts() async {
+  if (userRole == 'siswa') {
+    try {
+      var listPromo = await ApiService().getDiscountMenus();
+      if (mounted) {
+        setState(() {
+          promoProducts = listPromo;
+        });
+      }
+    } catch (e) {
+      print("Error fetching promo: $e");
+    }
+  }
+}
+  List<ProductModel> products = [];
+  List<ProductModel> promoProducts = []; // Tambah ini
+  bool isLoading = true;
+  String userRole = 'siswa'; 
+  String userName = '';
+  
+  // Controller untuk Search
+  TextEditingController searchController = TextEditingController();
+  Timer? _debounce;
+  
+
+  @override
+  void initState() {
+    super.initState();
+    getData();
+  }
+  
+
+  @override
+  void dispose() {
+    searchController.dispose();
+    _debounce?.cancel();
+    super.dispose();
+  }
+
+  void getData() async {
+    final prefs = await SharedPreferences.getInstance();
+    final role = prefs.getString('role') ?? 'siswa';
+    final name = prefs.getString('username') ?? 'User';
+
+    setState(() {
+      userRole = role;
+      userName = name;
+    });
+
+    fetchProducts();
+  }
+
+  // Update fetchProducts untuk menerima query
+  void fetchProducts({String query = ''}) async {
+    setState(() { isLoading = true; });
+    
+    List<ProductModel> result = [];
+
+    if (userRole == 'admin_stan' || userRole == 'stan') {
+       result = await ApiService().getStanMenu();
+       // Note: Jika Stan juga butuh search, logika servernya beda (biasanya filter lokal)
+       if(query.isNotEmpty) {
+         result = result.where((item) => item.name.toLowerCase().contains(query.toLowerCase())).toList();
+       }
+    } else {
+       // SISWA: Kirim query ke API
+       final foods = await ApiService().getFoods(query: query);
+       final drinks = await ApiService().getDrinks(query: query);
+       result = [...foods, ...drinks];
+    }
+
+    if (mounted) {
+      setState(() {
+        products = result;
+        isLoading = false;
+      });
+    }
+  }
+
+  // Fungsi saat user mengetik
+  void onSearchChanged(String value) {
+    // Debounce: Tunggu user selesai ngetik 500ms baru request (biar server gak berat)
+    if (_debounce?.isActive ?? false) _debounce!.cancel();
+    _debounce = Timer(const Duration(milliseconds: 500), () {
+      fetchProducts(query: value);
+    });
+  }
+
+  void handleLogout() async {
+    await ApiService().logout();
+    Navigator.pushNamedAndRemoveUntil(context, '/sign-in', (route) => false);
+  }
+
+  int get totalItems => products.fold(0, (sum, item) => sum + item.quantity);
+  int get totalPrice => products.fold(0, (sum, item) => sum + (item.price * item.quantity));
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kLightGreyColor,
+      body: SafeArea(
+        child: Column(
+          children: [
+            // HEADER & SEARCH BAR CONTAINER
+            Container(
+              color: kWhiteColor, // Background putih untuk header area
+              padding: const EdgeInsets.all(24),
+              child: Column(
+                
+                children: [
+                  // Row Header
+Row(
+  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+  children: [
+    Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('Halo, $userName', style: blackTextStyle.copyWith(fontSize: 16)),
+        Text(
+          userRole == 'siswa' ? 'Mau makan apa?' : 'Kelola Menu Anda',
+          style: blackTextStyle.copyWith(fontSize: 20, fontWeight: bold),
+        ),
+      ],
+    ),
+    Row(
+      children: [
+        // TOMBOL HISTORY BARU
+        IconButton(
+          onPressed: () {
+            Navigator.push(
+              context, 
+              MaterialPageRoute(builder: (context) => const TransactionPage())
+            );
+          },
+          icon: const Icon(Icons.history, color: Colors.blue),
+        ),
+        
+        // TOMBOL LOGOUT
+        IconButton(
+          onPressed: handleLogout,
+          icon: const Icon(Icons.logout, color: Colors.red),
+        ),
+        // Di dalam Row Header (AppBar) Home Page:
+
+if (userRole == 'stan' || userRole == 'admin_stan')
+  IconButton(
+    onPressed: () {
+      Navigator.push(context, MaterialPageRoute(builder: (context) => const ManageDiscountPage()));
+    },
+    icon: const Icon(Icons.percent, color: Colors.orange), // Ikon Diskon
+    tooltip: 'Kelola Diskon',
+  ),
+      ],
+    )
+  ],
+),
+                  
+                  const SizedBox(height: 16),
+                  
+                  // SEARCH BAR
+                  TextFormField(
+                    controller: searchController,
+                    onChanged: onSearchChanged,
+                    decoration: InputDecoration(
+                      hintText: 'Cari Nasi Goreng...',
+                      hintStyle: greyTextStyle,
+                      prefixIcon: Icon(Icons.search, color: kGreyColor),
+                      filled: true,
+                      fillColor: kLightGreyColor,
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: BorderSide.none,
+                      ),
+                      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+
+            // LIST MENU
+            Expanded(
+              child: isLoading
+                  ? const Center(child: CircularProgressIndicator())
+                  : products.isEmpty
+                      ? Center(
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              const Icon(Icons.search_off, size: 60, color: Colors.grey),
+                              const SizedBox(height: 10),
+                              Text('Menu tidak ditemukan', style: greyTextStyle),
+                            ],
+                          ),
+                        )
+                    : ListView(
+    padding: const EdgeInsets.all(24),
+    children: [
+
+      // ================= PROMO SECTION =================
+      if (userRole == 'siswa' && promoProducts.isNotEmpty) ...[
+        Text(
+          "Promo Spesial ðŸ”¥",
+          style: blackTextStyle.copyWith(
+            fontSize: 18,
+            fontWeight: semiBold,
+          ),
+        ),
+        const SizedBox(height: 12),
+
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            children: promoProducts.map((product) {
+              return _buildPromoItem(product);
+            }).toList(),
+          ),
+        ),
+
+        const SizedBox(height: 24),
+      ],
+      // ================= END PROMO =================
+
+      // ================= MENU BIASA =================
+      ...products.map((item) {
+        return _buildMenuItem(item);
+      })
+      
+      
+      .toList(),
+      
+
+    ],
+    
+  ),
+
+            ),
+
+            // FLOATING CART (Siswa Only)
+            if (userRole == 'siswa' && totalItems > 0)
+              Container(
+                padding: const EdgeInsets.all(20),
+                decoration: BoxDecoration(
+                  color: kWhiteColor,
+                  boxShadow: [const BoxShadow(color: Colors.black12, blurRadius: 10, offset: Offset(0, -5))],
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('$totalItems Item Dipilih', style: greyTextStyle),
+                        Text('Rp $totalPrice', style: blackTextStyle.copyWith(fontSize: 18, fontWeight: bold)),
+                      ],
+                    ),
+                    ElevatedButton(
+                      onPressed: () {
+                        final cart = products.where((p) => p.quantity > 0).toList();
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => CheckoutPage(cartItems: cart),
+                          ),
+                        );
+                      },
+                      style: ElevatedButton.styleFrom(backgroundColor: kPrimaryColor),
+                      child: Text('Checkout', style: whiteTextStyle.copyWith(fontWeight: bold)),
+                    )
+                  ],
+                ),
+              )
+          ],
+        ),
+      ),
+      floatingActionButton: (userRole == 'admin_stan' || userRole == 'stan')
+          ? FloatingActionButton(
+              backgroundColor: kPrimaryColor,
+              onPressed: () {
+                Navigator.push(
+                  context, 
+                  MaterialPageRoute(builder: (context) => const AddMenuPage())
+                ).then((_) => fetchProducts());
+              },
+              child: const Icon(Icons.add, color: Colors.white),
+            )
+          : null,
+    );
+  }
+
+  Widget _buildMenuItem(ProductModel item) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: kWhiteColor,
+        borderRadius: BorderRadius.circular(16),
+      ),
+      child: Row(
+        children: [
+          // FOTO
+          Container(
+            width: 80,
+            height: 80,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(12),
+              color: kLightGreyColor,
+              image: item.image != null
+                  ? DecorationImage(
+                      image: NetworkImage('https://ukk-p2.smktelkom-mlg.sch.id/${item.image}'), 
+                      fit: BoxFit.cover,
+                      onError: (_, __) => const Icon(Icons.fastfood),
+                    )
+                  : null,
+            ),
+            child: item.image == null ? const Icon(Icons.fastfood, color: Colors.grey) : null,
+          ),
+          const SizedBox(width: 12),
+          
+          // INFO
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(item.name, style: blackTextStyle.copyWith(fontSize: 16, fontWeight: semiBold)),
+                Text(item.description, style: greyTextStyle.copyWith(fontSize: 12), maxLines: 2),
+                const SizedBox(height: 4),
+                Text('Rp ${item.price}', style: primaryTextStyle.copyWith(fontWeight: bold)),
+              ],
+            ),
+          ),
+
+          // ACTION BUTTONS
+          if (userRole == 'siswa') ...[
+            Row(
+              children: [
+                if (item.quantity > 0)
+                  InkWell(
+                    onTap: () { setState(() { item.quantity--; }); },
+                    child: Icon(Icons.remove_circle_outline, color: kGreyColor),
+                  ),
+                if (item.quantity > 0)
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 8),
+                    child: Text('${item.quantity}', style: blackTextStyle.copyWith(fontWeight: bold)),
+                  ),
+                InkWell(
+                  onTap: () { setState(() { item.quantity++; }); },
+                  child: Icon(Icons.add_circle, color: kPrimaryColor),
+                ),
+              ],
+            )
+          ] else ...[
+             // EDIT/DELETE STAN
+             Column(
+               children: [
+                 InkWell(
+                   onTap: () {
+                      Navigator.push(context, MaterialPageRoute(builder: (context) => EditMenuPage(product: item)))
+                          .then((_) => fetchProducts());
+                   },
+                   child: Icon(Icons.edit, color: kBlueColor, size: 20),
+                 ),
+                 const SizedBox(height: 10),
+                 InkWell(
+                   onTap: () async {
+                      // Logic hapus
+                      bool confirm = await showDialog(context: context, builder: (_) => AlertDialog(
+                        title: const Text('Hapus?'),
+                        actions: [
+                          TextButton(onPressed: ()=>Navigator.pop(context, true), child: const Text('Hapus')),
+                        ],
+                      ));
+                      if(confirm) {
+                         await ApiService().deleteMenu(item.id);
+                         fetchProducts();
+                      }
+                   },
+                   child: Icon(Icons.delete, color: Colors.red, size: 20),
+                 ),
+               ],
+             )
+          ]
+        ],
+      ),
+    );
+  }
+  getInit() async {
+    
+    // ... logic user/role ...
+    
+    // Ambil Data Menu Biasa
+    var listFood = await ApiService().getFoods();
+    var listDrink = await ApiService().getDrinks();
+    
+    // Ambil Data Menu Diskon (FITUR 5)
+    var listPromo = await ApiService().getDiscountMenus();
+
+    if (mounted) {
+      setState(() {
+        products = [...listFood, ...listDrink];
+        promoProducts = listPromo; // Simpan ke list promo
+      });
+    }
+  }
+  Widget _buildPromoItem(ProductModel product) {
+  return Container(
+    width: 160,
+    margin: const EdgeInsets.only(right: 16),
+    padding: const EdgeInsets.all(12),
+    decoration: BoxDecoration(
+      color: kWhiteColor,
+      borderRadius: BorderRadius.circular(12),
+      boxShadow: const [
+        BoxShadow(color: Colors.black12, blurRadius: 4, offset: Offset(0, 2))
+      ],
+    ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        // Gambar
+        Container(
+          height: 100,
+          width: double.infinity,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(8),
+            color: kLightGreyColor,
+            image: product.image != null
+                ? DecorationImage(
+                    image: NetworkImage(
+                      'https://ukk-p2.smktelkom-mlg.sch.id/${product.image}',
+                    ),
+                    fit: BoxFit.cover,
+                  )
+                : null,
+          ),
+          child: product.image == null
+              ? const Icon(Icons.fastfood, color: Colors.grey)
+              : null,
+        ),
+
+        const SizedBox(height: 8),
+        Text(
+          product.name,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: blackTextStyle.copyWith(fontWeight: medium),
+        ),
+
+        const SizedBox(height: 4),
+        Row(
+          children: [
+            Text(
+              "Rp ${product.price}",
+              style: greyTextStyle.copyWith(
+                fontSize: 10,
+                decoration: TextDecoration.lineThrough,
+              ),
+            ),
+            const SizedBox(width: 6),
+            Text(
+              "Rp ${product.discountPrice}",
+              style: const TextStyle(
+                color: Colors.red,
+                fontWeight: FontWeight.bold,
+                fontSize: 12,
+              ),
+            ),
+          ],
+        ),
+
+        const SizedBox(height: 8),
+        SizedBox(
+          width: double.infinity,
+          height: 30,
+          child: ElevatedButton(
+            onPressed: () {
+              setState(() {
+                product.quantity++;
+              });
+            },
+            style: ElevatedButton.styleFrom(backgroundColor: kPrimaryColor),
+            child: const Text(
+              "Pesan",
+              style: TextStyle(fontSize: 10, color: Colors.white),
+            ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+
+}
+
+==============================
+lib\ui\pages\manage_discount_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:intl/intl.dart'; // Pastikan tambah intl di pubspec.yaml jika belum
+import 'package:ukk_kantin/models/product_model.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+
+class ManageDiscountPage extends StatefulWidget {
+  const ManageDiscountPage({super.key});
+
+  @override
+  State<ManageDiscountPage> createState() => _ManageDiscountPageState();
+}
+
+class _ManageDiscountPageState extends State<ManageDiscountPage> {
+  List<dynamic> discounts = [];
+  List<ProductModel> myMenus = []; // Untuk dropdown pilih makanan
+  bool isLoading = true;
+
+  @override
+  void initState() {
+    super.initState();
+    getData();
+  }
+
+  void getData() async {
+    setState(() { isLoading = true; });
+    
+    // Ambil Data Diskon
+    final listDiskon = await ApiService().getDiscounts();
+    // Ambil Data Menu Stan (Untuk dipilih nanti)
+    final listMenu = await ApiService().getStanMenu();
+
+    if (mounted) {
+      setState(() {
+        discounts = listDiskon;
+        myMenus = listMenu;
+        isLoading = false;
+      });
+    }
+  }
+
+  // === FUNGSI 1: BUAT DISKON BARU ===
+ void showCreateDiscountDialog() {
+    TextEditingController nameController = TextEditingController();
+    TextEditingController descController = TextEditingController();
+    TextEditingController dateController = TextEditingController();
+    TextEditingController percentController = TextEditingController(); // TAMBAHAN
+    
+    // Default tanggal hari ini s/d 7 hari ke depan
+    String startDate = DateFormat('yyyy-MM-dd').format(DateTime.now());
+    String endDate = DateFormat('yyyy-MM-dd').format(DateTime.now().add(const Duration(days: 7)));
+    
+    dateController.text = "$startDate s/d $endDate";
+
+    showDialog(
+      context: context, 
+      builder: (context) => AlertDialog(
+        title: const Text("Buat Promo Baru"),
+        content: SingleChildScrollView( // Pakai scroll biar gak mentok keyboard
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              TextField(
+                controller: nameController, 
+                decoration: const InputDecoration(labelText: "Nama Promo (Cth: Jumat Berkah)")
+              ),
+              TextField(
+                controller: descController, 
+                decoration: const InputDecoration(labelText: "Keterangan")
+              ),
+              // INPUT PERSENTASE (WAJIB)
+              TextField(
+                controller: percentController, 
+                keyboardType: TextInputType.number,
+                decoration: const InputDecoration(
+                  labelText: "Persentase Diskon (%)",
+                  hintText: "Contoh: 10 atau 0",
+                  suffixText: "%"
+                )
+              ),
+              const SizedBox(height: 10),
+              Text("Masa Berlaku: $startDate s/d $endDate", style: const TextStyle(fontSize: 12, color: Colors.grey)),
+            ],
+          ),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context), child: const Text("Batal")),
+          ElevatedButton(
+            onPressed: () async {
+              // Validasi input tidak boleh kosong
+              if (nameController.text.isNotEmpty && percentController.text.isNotEmpty) {
+                
+                int percent = int.tryParse(percentController.text) ?? 0;
+
+                bool success = await ApiService().createDiscount(
+                  nameController.text, 
+                  descController.text, 
+                  startDate, 
+                  endDate,
+                  percent // Kirim persentase
+                );
+
+                if (success && mounted) {
+                  Navigator.pop(context);
+                  getData();
+                  ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text("Promo Berhasil Dibuat!")));
+                } else {
+                  // Tambahkan pesan error jika gagal
+                  if (mounted) {
+                    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text("Gagal! Cek Log Terminal.")));
+                  }
+                }
+              }
+            }, 
+            child: const Text("Simpan")
+          )
+        ],
+      )
+    );
+  }
+
+  // === FUNGSI 2: TAMBAH MENU KE DISKON ===
+  void showAddMenuToDiscountDialog(int idDiskon, String namaDiskon) {
+    ProductModel? selectedMenu;
+    TextEditingController priceController = TextEditingController();
+
+    showDialog(
+      context: context,
+      builder: (context) => StatefulBuilder( // Butuh StatefulBuilder agar Dropdown berubah
+        builder: (context, setStateDialog) {
+          return AlertDialog(
+            title: Text("Tambah Menu ke '$namaDiskon'"),
+            content: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                // DROPDOWN PILIH MENU
+                DropdownButton<ProductModel>(
+                  isExpanded: true,
+                  hint: const Text("Pilih Menu"),
+                  value: selectedMenu,
+                  items: myMenus.map((menu) {
+                    return DropdownMenuItem(
+                      value: menu,
+                      child: Text("${menu.name} (Rp ${menu.price})"),
+                    );
+                  }).toList(),
+                  onChanged: (val) {
+                    setStateDialog(() {
+                      selectedMenu = val;
+                    });
+                  },
+                ),
+                const SizedBox(height: 16),
+                // INPUT HARGA DISKON
+                TextField(
+                  controller: priceController,
+                  keyboardType: TextInputType.number,
+                  decoration: const InputDecoration(
+                    labelText: "Harga Diskon (Lebih Murah)",
+                    prefixText: "Rp ",
+                    border: OutlineInputBorder()
+                  ),
+                ),
+              ],
+            ),
+            actions: [
+              TextButton(onPressed: () => Navigator.pop(context), child: const Text("Batal")),
+              ElevatedButton(
+                onPressed: () async {
+                  if (selectedMenu != null && priceController.text.isNotEmpty) {
+                    bool success = await ApiService().addMenuToDiscount(
+                      idDiskon, 
+                      selectedMenu!.id, 
+                      int.parse(priceController.text)
+                    );
+                    
+                    if (success && mounted) {
+                      Navigator.pop(context);
+                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text("Berhasil mendiskon ${selectedMenu!.name}!")));
+                    } else {
+                       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text("Gagal menambahkan menu")));
+                    }
+                  }
+                },
+                child: const Text("Simpan")
+              )
+            ],
+          );
+        }
+      )
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text("Kelola Diskon"), elevation: 0),
+      backgroundColor: kLightGreyColor,
+      floatingActionButton: FloatingActionButton(
+        onPressed: showCreateDiscountDialog,
+        backgroundColor: kPrimaryColor,
+        child: const Icon(Icons.add),
+      ),
+      body: isLoading 
+        ? const Center(child: CircularProgressIndicator())
+        : discounts.isEmpty 
+           ? const Center(child: Text("Belum ada promo aktif"))
+           : ListView.builder(
+               padding: const EdgeInsets.all(20),
+               itemCount: discounts.length,
+               itemBuilder: (context, index) {
+                 final item = discounts[index];
+                 return Card(
+                   margin: const EdgeInsets.only(bottom: 12),
+                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                   child: ListTile(
+                     title: Text(item['nama_diskon'] ?? 'Promo', style: blackTextStyle.copyWith(fontWeight: semiBold)),
+                    // KODE LAMA (Salah Nama Kolom)
+subtitle: Text("${item['awal']} s/d ${item['akhir']}\nKet: ${item['keterangan']}"),
+                     trailing: IconButton(
+                       icon: Icon(Icons.add_circle, color: kPrimaryColor),
+                       onPressed: () {
+                         // Saat diklik, muncul dialog tambah menu
+                         int id = int.tryParse(item['id_diskon']?.toString() ?? '0') ?? 0;
+                         showAddMenuToDiscountDialog(id, item['nama_diskon']);
+                       },
+                     ),
+                     isThreeLine: true,
+                   ),
+                 );
+               },
+             ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\manage_menu_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'package:ukk_kantin/models/product_model.dart';
+import 'package:ukk_kantin/ui/pages/add_menu_page.dart'; // Kita buat habis ini
+import 'package:ukk_kantin/ui/pages/edit_menu_page.dart';
+
+class ManageMenuPage extends StatefulWidget {
+  const ManageMenuPage({super.key});
+
+  @override
+  State<ManageMenuPage> createState() => _ManageMenuPageState();
+}
+
+class _ManageMenuPageState extends State<ManageMenuPage> {
+  
+  // Fungsi Refresh Data
+  Future<void> _refreshData() async {
+    setState(() {});
+  }
+
+  // Fungsi Hapus
+  void _handleDelete(int id) async {
+    bool confirm = await showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text("Hapus Menu?"),
+        content: const Text("Menu ini akan hilang permanen."),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text("Batal")),
+          TextButton(onPressed: () => Navigator.pop(context, true), child: const Text("Hapus", style: TextStyle(color: Colors.red))),
+        ],
+      ),
+    );
+
+    if (confirm) {
+      bool success = await ApiService().deleteMenu(id);
+      if (success) {
+        _refreshData();
+        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text("Berhasil dihapus")));
+      } else {
+        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text("Gagal menghapus")));
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kLightGreyColor,
+      appBar: AppBar(
+        title: Text('Kelola Menu', style: blackTextStyle.copyWith(fontWeight: bold)),
+        backgroundColor: kWhiteColor,
+        elevation: 0,
+        iconTheme: const IconThemeData(color: Colors.black),
+      ),
+      // TOMBOL TAMBAH (+)
+      floatingActionButton: FloatingActionButton(
+        backgroundColor: kPrimaryColor,
+        child: const Icon(Icons.add, color: Colors.white),
+        onPressed: () async {
+          // Pindah ke halaman Tambah, kalau balik refresh data
+          await Navigator.push(
+            context, 
+            MaterialPageRoute(builder: (context) => const AddMenuPage())
+          );
+          _refreshData();
+        },
+      ),
+      body: FutureBuilder<List<ProductModel>>(
+        future: ApiService().getStanMenu(),
+        builder: (context, snapshot) {
+          if (snapshot.connectionState == ConnectionState.waiting) {
+            return Center(child: CircularProgressIndicator(color: kPrimaryColor));
+          }
+          
+          if (!snapshot.hasData || snapshot.data!.isEmpty) {
+            return const Center(child: Text("Belum ada menu. Tambah yuk!"));
+          }
+
+          return ListView.builder(
+            padding: const EdgeInsets.all(20),
+            itemCount: snapshot.data!.length,
+            itemBuilder: (context, index) {
+              final item = snapshot.data![index];
+              return Container(
+                margin: const EdgeInsets.only(bottom: 16),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: kWhiteColor,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Row(
+                  children: [
+// Gambar Kecil (Thumbnail)
+                    Container(
+                      width: 60, height: 60,
+                      decoration: BoxDecoration(
+                        color: Colors.grey[200],
+                        borderRadius: BorderRadius.circular(8),
+                        image: DecorationImage(
+                           image: item.image != null && item.image!.isNotEmpty
+                              // Ganti path sesuai server sekolah (bisa jadi butuh /storage/ di depannya)
+                              ? NetworkImage('https://ukk-p2.smktelkom-mlg.sch.id/${item.image}') 
+                              : const AssetImage('assets/images/logo.png') as ImageProvider,
+                           fit: BoxFit.cover,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    // Teks
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(item.name, style: blackTextStyle.copyWith(fontSize: 16, fontWeight: medium)),
+                          Text("Rp ${item.price}", style: primaryTextStyle),
+                        ],
+                      ),
+                    ),
+                    // Tombol Hapus
+                    IconButton(
+                      onPressed: () => _handleDelete(item.id),
+                      icon: const Icon(Icons.delete, color: Colors.red),
+                    ),// ... kode sebelumnya (Row children)
+                    
+                    // Tombol Edit (Baru)
+                    IconButton(
+                      onPressed: () async {
+                        // Pindah ke halaman Edit bawa data item
+                        // Gunakan result 'true' jika berhasil update untuk refresh halaman
+                        final result = await Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => EditMenuPage(product: item),
+                          ),
+                        );
+                        
+                        // Jika kembali membawa kabar sukses, refresh data
+                        if (result == true) {
+                          _refreshData();
+                        }
+                      },
+                      icon: const Icon(Icons.edit, color: Colors.blue),
+                    ),
+
+                    // Tombol Hapus (Yang sudah ada)
+                   
+                    
+                  ],
+                  
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\sign_in_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+
+class SignInPage extends StatefulWidget {
+  const SignInPage({super.key});
+
+  @override
+  State<SignInPage> createState() => _SignInPageState();
+}
+
+class _SignInPageState extends State<SignInPage> {
+  final TextEditingController usernameController = TextEditingController(text: '');
+  final TextEditingController passwordController = TextEditingController(text: '');
+  
+  bool isLoading = false;
+  bool isStan = false; // FALSE = Siswa, TRUE = Stan
+
+  @override
+  Widget build(BuildContext context) {
+    
+    void handleLogin() async {
+      // Validasi input kosong
+      if (usernameController.text.isEmpty || passwordController.text.isEmpty) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(backgroundColor: kPrimaryColor, content: const Text('Isi username & password dulu ya!')),
+        );
+        return;
+      }
+
+      setState(() { isLoading = true; });
+
+      // Panggil Service Login dengan parameter isStan
+      final result = await ApiService().login(
+        usernameController.text,
+        passwordController.text,
+        isStan, // Kirim status role yang dipilih
+      );
+
+      setState(() { isLoading = false; });
+
+      if (result['success']) {
+        // Jika berhasil, arahkan ke Home
+        Navigator.pushNamedAndRemoveUntil(context, '/home', (route) => false);
+      } else {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            backgroundColor: Colors.red,
+            content: Text(result['message'] ?? 'Login Gagal'),
+          ),
+        );
+      }
+    }
+
+    return Scaffold(
+      backgroundColor: kLightGreyColor,
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 40),
+          children: [
+            // 1. HEADER
+            Center(
+              child: Container(
+                width: 100,
+                height: 100,
+                decoration: const BoxDecoration(
+                  image: DecorationImage(image: AssetImage('assets/images/logo.png')),
+                ),
+              ),
+            ),
+            const SizedBox(height: 20),
+            Text(
+              'Sign In',
+              textAlign: TextAlign.center,
+              style: blackTextStyle.copyWith(fontSize: 24, fontWeight: bold),
+            ),
+            const SizedBox(height: 30),
+
+            // --- PILIHAN LOGIN SEBAGAI ---
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              decoration: BoxDecoration(
+                color: kWhiteColor,
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: kPrimaryColor.withOpacity(0.5)),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text(
+                    isStan ? 'Masuk sebagai STAN' : 'Masuk sebagai SISWA',
+                    style: blackTextStyle.copyWith(fontWeight: semiBold),
+                  ),
+                  Switch(
+                    value: isStan,
+                    activeColor: kPrimaryColor,
+                    onChanged: (value) {
+                      setState(() {
+                        isStan = value;
+                      });
+                    },
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 20),
+            // -----------------------------
+
+            // 2. INPUT USERNAME
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: kWhiteColor,
+                borderRadius: BorderRadius.circular(14),
+              ),
+              child: Row(
+                children: [
+                  const Icon(Icons.person, color: Colors.grey),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: TextFormField(
+                      controller: usernameController,
+                      decoration: const InputDecoration.collapsed(hintText: 'Username'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 20),
+
+            // 3. INPUT PASSWORD
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: kWhiteColor,
+                borderRadius: BorderRadius.circular(14),
+              ),
+              child: Row(
+                children: [
+                  const Icon(Icons.lock, color: Colors.grey),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: TextFormField(
+                      controller: passwordController,
+                      obscureText: true,
+                      decoration: const InputDecoration.collapsed(hintText: 'Password'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 30),
+
+            // 4. TOMBOL SIGN IN
+            isLoading 
+              ? Center(child: CircularProgressIndicator(color: kPrimaryColor)) 
+              : SizedBox(
+                  height: 50,
+                  width: double.infinity,
+                  child: ElevatedButton(
+                    onPressed: handleLogin,
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: kPrimaryColor,
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                    ),
+                    child: Text(
+                      'Sign In',
+                      style: whiteTextStyle.copyWith(fontSize: 16, fontWeight: bold),
+                    ),
+                  ),
+                ),
+            
+            const SizedBox(height: 20),
+            
+            // 5. Link ke Sign Up
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text("Belum punya akun? ", style: greyTextStyle.copyWith(fontSize: 14)),
+                GestureDetector(
+                  onTap: () { Navigator.pushNamed(context, '/sign-up'); },
+                  child: Text(
+                    'Daftar', 
+                    style: primaryTextStyle.copyWith(fontSize: 14, fontWeight: bold)
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\sign_up_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'dart:io';
+
+
+class SignUpPage extends StatefulWidget {
+  const SignUpPage({super.key});
+
+  @override
+  State<SignUpPage> createState() => _SignUpPageState();
+}
+
+class _SignUpPageState extends State<SignUpPage> {
+  // Controller input
+  final TextEditingController nameController = TextEditingController(text: '');
+  final TextEditingController usernameController = TextEditingController(text: '');
+  final TextEditingController passwordController = TextEditingController(text: '');
+  // Tambahkan controller baru di _SignUpPageState
+final TextEditingController alamatController = TextEditingController();
+final TextEditingController telpController = TextEditingController();
+File? selectedImage; // Untuk menampung foto profil siswa
+  
+  
+  bool isLoading = false;
+  bool isStan = false; // Pilihan Role
+
+  @override
+  Widget build(BuildContext context) {
+    
+    void handleRegister() async {
+      // Validasi input
+      if (nameController.text.isEmpty || 
+          usernameController.text.isEmpty || 
+          passwordController.text.isEmpty) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(backgroundColor: kPrimaryColor, content: const Text('Isi semua data dulu!')),
+        );
+        return;
+      }
+
+      setState(() { isLoading = true; });
+
+      // Panggil API Register
+      bool success = await ApiService().register(
+  nama: nameController.text,
+  alamat: alamatController.text,
+  telp: telpController.text,
+  username: usernameController.text,
+  password: passwordController.text,
+  foto: selectedImage,
+  isStan: isStan,
+);
+
+
+      setState(() { isLoading = false; });
+
+      if (success) {
+        // Jika sukses, kembali ke Login dan kasih notif
+        Navigator.pop(context); 
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            backgroundColor: Colors.green,
+            content: Text('Register Berhasil! Silakan Login.'),
+          ),
+        );
+      } else {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            backgroundColor: kPrimaryColor,
+            content: const Text('Register Gagal. Cek Terminal untuk errornya.'),
+          ),
+        );
+      }
+    }
+
+    return Scaffold(
+      backgroundColor: kLightGreyColor,
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
+          children: [
+            // Judul
+            Text(
+              'Sign Up',
+              style: blackTextStyle.copyWith(fontSize: 24, fontWeight: bold),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              'Daftar akun baru',
+              style: greyTextStyle.copyWith(fontSize: 14),
+            ),
+            const SizedBox(height: 30),
+
+            // --- PILIHAN ROLE ---
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              decoration: BoxDecoration(
+                color: kWhiteColor,
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: kPrimaryColor),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text(
+                    isStan ? 'Daftar STAN KANTIN' : 'Daftar SISWA',
+                    style: blackTextStyle.copyWith(fontWeight: semiBold),
+                  ),
+                  Switch(
+                    value: isStan,
+                    activeColor: kPrimaryColor,
+                    onChanged: (value) {
+                      setState(() { isStan = value; });
+                    },
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 20),
+
+            // 1. INPUT NAMA
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(color: kWhiteColor, borderRadius: BorderRadius.circular(14)),
+              child: TextFormField(
+                controller: nameController,
+                decoration: const InputDecoration.collapsed(hintText: 'Nama Lengkap'),
+              ),
+            ),
+            const SizedBox(height: 20),
+
+            // 2. INPUT USERNAME
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(color: kWhiteColor, borderRadius: BorderRadius.circular(14)),
+              child: TextFormField(
+                controller: usernameController,
+                decoration: const InputDecoration.collapsed(hintText: 'Username'),
+              ),
+            ),
+            const SizedBox(height: 20),
+
+            // 3. INPUT PASSWORD
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(color: kWhiteColor, borderRadius: BorderRadius.circular(14)),
+              child: TextFormField(
+                controller: passwordController,
+                obscureText: true,
+                decoration: const InputDecoration.collapsed(hintText: 'Password'),
+              ),
+            ),
+            const SizedBox(height: 30),
+
+            // 4. TOMBOL DAFTAR
+            isLoading 
+              ? Center(child: CircularProgressIndicator(color: kPrimaryColor)) 
+              : SizedBox(
+                  height: 50,
+                  width: double.infinity,
+                  child: ElevatedButton(
+                    onPressed: handleRegister,
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: kPrimaryColor,
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                    ),
+                    child: Text(
+                      'Sign Up',
+                      style: whiteTextStyle.copyWith(fontSize: 16, fontWeight: bold),
+                    ),
+                  ),
+                ),
+            
+            const SizedBox(height: 20),
+
+            // Kembali ke Login
+            GestureDetector(
+              onTap: () => Navigator.pop(context),
+              child: Center(
+                child: Text('Sudah punya akun? Login', style: greyTextStyle),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\splash_page.dart
+------------------------------
+import 'dart:async';
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+
+class SplashPage extends StatefulWidget {
+  const SplashPage({super.key});
+
+  @override
+  State<SplashPage> createState() => _SplashPageState();
+}
+
+class _SplashPageState extends State<SplashPage> {
+  
+  @override
+  void initState() {
+    super.initState();
+    // Timer: Setelah 3 detik, pindah ke halaman 'welcome' (Halaman Sign In/Sign Up)
+    Timer(const Duration(seconds: 3), () {
+      Navigator.pushNamedAndRemoveUntil(context, '/welcome', (route) => false);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kPrimaryColor, // Warna Merah sesuai theme.dart
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            // Menampilkan Logo
+            Container(
+              width: 150,
+              height: 150,
+              decoration: const BoxDecoration(
+                image: DecorationImage(
+                  image: AssetImage('assets/images/logo.png'),
+                ),
+              ),
+            ),
+            const SizedBox(height: 20),
+            // Teks Nama Aplikasi (Opsional, sesuai desain ada teks "WAROENG JAMBOEL")
+            Text(
+              'Kantin',
+              style: whiteTextStyle.copyWith(
+                fontSize: 24,
+                fontWeight: extraBold,
+                letterSpacing: 2,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\transaction_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:ukk_kantin/models/transaction_model.dart';
+import 'package:ukk_kantin/services/api_service.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+
+class TransactionPage extends StatefulWidget {
+  const TransactionPage({super.key});
+
+  @override
+  State<TransactionPage> createState() => _TransactionPageState();
+}
+
+class _TransactionPageState extends State<TransactionPage> {
+  List<TransactionModel> transactions = [];
+  bool isLoading = true;
+  String userRole = 'siswa';
+
+  @override
+  void initState() {
+    super.initState();
+    getData();
+  }
+
+  void getData() async {
+    final prefs = await SharedPreferences.getInstance();
+    final role = prefs.getString('role') ?? 'siswa';
+    
+    setState(() { userRole = role; });
+    fetchTransactions(role);
+  }
+
+  void fetchTransactions(String role) async {
+    setState(() { isLoading = true; });
+    bool isStan = (role == 'admin_stan' || role == 'stan');
+    
+    List<TransactionModel> result = await ApiService().getTransactions(isStan: isStan);
+    
+    // TAMBAHKAN INI: Membalik urutan agar order terbaru ada di paling atas
+    if (result.isNotEmpty) {
+      result = result.reversed.toList();
+    }
+    
+    if (mounted) {
+      setState(() {
+        transactions = result;
+        isLoading = false;
+      });
+    }
+  }
+
+  // Handle Update Status (Khusus Stan)
+  void handleUpdateStatus(int id, String newStatus) async {
+    // Note: Karena ID dari history kadang bug (mengirim ID siswa), 
+    // fitur update status mungkin bermasalah jika server tidak mengirim ID transaksi yang benar.
+    // Tapi kita coba tetap kirim requestnya.
+    bool success = await ApiService().updateStatusTransaksi(id, newStatus);
+    if (success) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Text('Status diubah jadi $newStatus'),
+        backgroundColor: Colors.green,
+      ));
+      getData(); 
+    } else {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+        content: Text('Gagal update status'),
+        backgroundColor: Colors.red,
+      ));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Riwayat Pesanan"),
+        backgroundColor: kWhiteColor,
+        foregroundColor: kBlackColor,
+        elevation: 0,
+      ),
+      backgroundColor: kLightGreyColor,
+      body: isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : transactions.isEmpty
+              ? Center(child: Text("Belum ada transaksi bulan ini", style: greyTextStyle))
+              : RefreshIndicator(
+                  onRefresh: () async => getData(),
+                  child: ListView.builder(
+                    padding: const EdgeInsets.all(20),
+                    itemCount: transactions.length,
+                    itemBuilder: (context, index) {
+                      return _buildTransactionItem(transactions[index]);
+                    },
+                  ),
+                ),
+    );
+  }
+
+  Widget _buildTransactionItem(TransactionModel item) {
+    // 1. Tentukan Warna & Label Status
+    Color statusColor = kGreyColor;
+    String statusLabel = item.status.toUpperCase();
+    
+    if (item.status == 'dimasak') {
+      statusColor = Colors.orange;
+    } else if (item.status == 'diantar') {
+      statusColor = Colors.blue;
+    } else if (item.status == 'selesai' || item.status == 'diterima' || item.status == 'sampai') {
+      statusColor = Colors.green;
+    } else if (item.status == 'belum dikonfirm' || item.status == 'menunggu') {
+      statusColor = Colors.redAccent;
+      statusLabel = "MENUNGGU";
+    }
+
+    return Container(
+      margin: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: kWhiteColor,
+        borderRadius: BorderRadius.circular(12),
+        boxShadow: [BoxShadow(color: Colors.black12, blurRadius: 4, offset: Offset(0,2))]
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          // HEADER: TANGGAL & STATUS
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              // Tampilkan Tanggal
+              Text(
+                item.date, 
+                style: blackTextStyle.copyWith(fontWeight: semiBold, fontSize: 13),
+              ),
+              // Badge Status
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                decoration: BoxDecoration(
+                  color: statusColor.withOpacity(0.1),
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                child: Text(
+                  statusLabel,
+                  style: blackTextStyle.copyWith(
+                      color: statusColor, fontSize: 10, fontWeight: bold),
+                ),
+              ),
+            ],
+          ),
+          
+          const SizedBox(height: 8),
+          
+          // NAMA PELANGGAN (Hanya muncul jika yang login adalah Stan)
+          if (userRole != 'siswa')
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8.0),
+              child: Text("Pelanggan: ${item.customerName}", style: greyTextStyle.copyWith(fontSize: 12)),
+            ),
+            
+          const Divider(),
+
+          // DETAIL MENU
+          // Jika detail kosong (Siswa), tampilkan placeholder
+          if (item.details.isEmpty)
+             Padding(
+               padding: const EdgeInsets.symmetric(vertical: 8.0),
+               child: Row(
+                 children: [
+                   Icon(Icons.receipt_long, color: kGreyColor, size: 20),
+                   const SizedBox(width: 8),
+                   Text(
+                     "Paket Makanan / Minuman", 
+                     style: blackTextStyle.copyWith(fontSize: 14)
+                   ),
+                 ],
+               ),
+             )
+          else 
+            // Jika detail ada (Stan), tampilkan list menu
+            ...item.details.map((detail) => Padding(
+                padding: const EdgeInsets.symmetric(vertical: 4),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Text("${detail.qty}x ${detail.menuName}", style: blackTextStyle.copyWith(fontSize: 13)),
+                    Text("Rp ${detail.price}", style: blackTextStyle.copyWith(fontSize: 13)),
+                  ],
+                ),
+              )),
+          
+          const SizedBox(height: 12),
+          
+          // TOTAL HARGA
+          // Hanya tampilkan jika total > 0 (karena API siswa kadang kirim 0)
+          if (item.total > 0) ...[
+            const Divider(),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text("Total Bayar", style: blackTextStyle.copyWith(fontWeight: bold)),
+                Text("Rp ${item.total}", style: primaryTextStyle.copyWith(fontWeight: bold, fontSize: 16)),
+              ],
+            ),
+          ],
+
+          // TOMBOL AKSI (Hanya untuk Stan)
+          if (userRole == 'admin_stan' || userRole == 'stan') ...[
+            const SizedBox(height: 16),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                // Tombol Masak (Muncul kalau status Menunggu)
+                if (item.status == 'belum dikonfirm' || item.status == 'menunggu')
+                   _actionButton(item.id, 'dimasak', Colors.orange, 'Masak'),
+                
+                // Tombol Antar (Muncul kalau status Dimasak)
+                if (item.status == 'dimasak')
+                   _actionButton(item.id, 'diantar', Colors.blue, 'Antar'),
+                
+                // Tombol Selesai (Muncul kalau status Diantar)
+                if (item.status == 'diantar')
+                   _actionButton(item.id, 'selesai', Colors.green, 'Selesai'),
+              ],
+            )
+          ]
+        ],
+      ),
+    );
+  }
+
+  Widget _actionButton(int id, String status, Color color, String label) {
+    return SizedBox(
+      height: 36,
+      child: ElevatedButton(
+        onPressed: () => handleUpdateStatus(id, status),
+        style: ElevatedButton.styleFrom(
+          backgroundColor: color,
+          padding: const EdgeInsets.symmetric(horizontal: 12),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))
+        ),
+        child: Text(label, style: const TextStyle(color: Colors.white, fontSize: 12)),
+      ),
+    );
+  }
+}
+
+==============================
+lib\ui\pages\welcome_page.dart
+------------------------------
+import 'package:flutter/material.dart';
+import 'package:ukk_kantin/shared/theme.dart';
+
+class WelcomePage extends StatelessWidget {
+  const WelcomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kLightGreyColor, // Background abu-abu muda sesuai desain
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            // 1. Gambar Logo (Hero Image)
+            Container(
+              width: 130,
+              height: 150,
+              decoration: const BoxDecoration(
+                image: DecorationImage(
+                  image: AssetImage('assets/images/logo.png'),
+                ),
+              ),
+            ),
+            const SizedBox(height: 50),
+
+            // 2. Judul Besar
+            Text(
+              'Selamat Datang!',
+              style: blackTextStyle.copyWith(
+                fontSize: 24,
+                fontWeight: extraBold,
+              ),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              'Silakan masuk atau daftar untuk lanjut',
+              style: greyTextStyle.copyWith(
+                fontSize: 14,
+                fontWeight: medium,
+              ),
+            ),
+            
+            const SizedBox(height: 50),
+
+            // 3. Tombol SIGN IN (Masuk)
+            Container(
+              width: 300,
+              height: 50,
+              margin: const EdgeInsets.only(bottom: 20),
+              child: ElevatedButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, '/sign-in');
+                },
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: kPrimaryColor, // Merah
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(18), // Radius sesuai desain
+                  ),
+                ),
+                child: Text(
+                  'Sign In',
+                  style: whiteTextStyle.copyWith(
+                    fontSize: 18,
+                    fontWeight: bold,
+                  ),
+                ),
+              ),
+            ),
+
+            // 4. Tombol SIGN UP (Daftar)
+            Container(
+              width: 300,
+              height: 50,
+              child: OutlinedButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, '/sign-up');
+                },
+                style: OutlinedButton.styleFrom(
+                  side: BorderSide(color: kPrimaryColor, width: 2), // Garis Merah
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(18),
+                  ),
+                ),
+                child: Text(
+                  'Sign Up',
+                  style: primaryTextStyle.copyWith(
+                    fontSize: 18,
+                    fontWeight: bold,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+==============================
+test\widget_test.dart
+------------------------------
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:ukk_salma/main.dart';
+
+void main() {
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget( MyApp());
+
+    // Verify that our counter starts at 0.
+    expect(find.text('0'), findsOneWidget);
+    expect(find.text('1'), findsNothing);
+
+    // Tap the '+' icon and trigger a frame.
+    await tester.tap(find.byIcon(Icons.add));
+    await tester.pump();
+
+    // Verify that our counter has incremented.
+    expect(find.text('0'), findsNothing);
+    expect(find.text('1'), findsOneWidget);
+  });
+}
+
